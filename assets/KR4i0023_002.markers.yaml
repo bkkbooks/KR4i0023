@@ -121,6 +121,7 @@ markers:
   - {type: line-break, offset: 346, content: '', id: KR4i0023_WYG_002-2a04}
   - {type: indent, offset: 346, content: 　, id: KR4i0023_krp_002-bkkind20}
   - {type: punctuation, offset: 356, content: (, id: KR4i0023_krp_002-bkkpn1}
+  - {type: voice, offset: 356, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 357, content: /, id: KR4i0023_krp_002-bkkpn2}
   - {type: punctuation, offset: 357, content: ), id: KR4i0023_krp_002-bkkpn3}
   - {type: indent, offset: 357, content: 　　　　　, id: KR4i0023_krp_002-bkkind21}
@@ -408,6 +409,7 @@ markers:
   - {type: line-break, offset: 1268, content: '', id: KR4i0023_WYG_002-5a04}
   - {type: indent, offset: 1268, content: 　, id: KR4i0023_krp_002-bkkind64}
   - {type: punctuation, offset: 1284, content: (, id: KR4i0023_krp_002-bkkpn4}
+  - {type: voice, offset: 1284, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 1285, content: /, id: KR4i0023_krp_002-bkkpn5}
   - {type: punctuation, offset: 1285, content: ), id: KR4i0023_krp_002-bkkpn6}
   - {type: 'kr:newline', offset: 1288, content: '
@@ -1269,6 +1271,7 @@ markers:
   - {type: line-break, offset: 3924, content: '', id: KR4i0023_WYG_002-14a02}
   - {type: indent, offset: 3924, content: 　, id: KR4i0023_krp_002-bkkind190}
   - {type: punctuation, offset: 3930, content: (, id: KR4i0023_krp_002-bkkpn7}
+  - {type: voice, offset: 3930, length: 30, name: note, id: n3}
   - {type: punctuation, offset: 3945, content: /, id: KR4i0023_krp_002-bkkpn8}
   - {type: substitution, offset: 3946, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17353}}
   - {type: punctuation, offset: 3960, content: ), id: KR4i0023_krp_002-bkkpn9}
@@ -1451,4 +1454,4 @@ markers:
 
       ', id: KR4i0023_krp_002-bkkkrnewl269}
   back: []
-hash: sha256:9ae4b3bd166216e3634a2a91141ec137e102bd226a80cb44ee333cc903df5a71
+hash: sha256:75580997f1d1daa4f69a9322ecc1ba3044e46cc45488bfe0fc18a54d3137704d
